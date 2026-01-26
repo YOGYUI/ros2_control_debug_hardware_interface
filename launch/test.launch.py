@@ -39,7 +39,7 @@ def generate_launch_description() -> LaunchDescription:
             robot_description,
             ParameterFile(cfg_file_path, allow_substs=True),
         ],
-        # prefix=['gdbserver localhost:1234'],
+        prefix=['gdbserver localhost:1234'],
         emulate_tty=True
     )
     ld.add_action(ros2_control_node)
