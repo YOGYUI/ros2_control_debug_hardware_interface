@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="my_robot">
+    <link name="world" />
+
+    <joint name="joint_1" type="continuous">
+        <parent link="world"/>
+        <child link="link_1" />
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+    </joint>
+    <link name="link_1"/>
+
+    <ros2_control name="my_robot_control" type="system">
+        <hardware>
+            <plugin>my_hardware_interface/myHardwareInterface</plugin>
+        </hardware>
+
+        <joint name="joint_1">
+            <command_interface name="position" />
+            <state_interface name="position" />
+            <state_interface name="velocity" />
+        </joint>
+    </ros2_control>
+    
+</robot>

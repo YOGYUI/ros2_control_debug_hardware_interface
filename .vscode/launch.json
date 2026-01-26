@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ROS2 Control Node",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "~/ros2_ws/install/ros2_control_debug_test/lib/ros2_control_debug_test/my_ros2_control_node",
+            "miDebuggerServerAddress": "localhost:1234",
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/src",
+            "environment": [],
+            "externalConsole": true,
+            "linux": {
+              "MIMode": "gdb"
+            },
+            "osx": {
+              "MIMode": "gdb"
+            },
+            "windows": {
+              "MIMode": "gdb"
+            }
+          }
+    ]
+}

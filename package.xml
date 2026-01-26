@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+    <name>ros2_control_debug_test</name>
+    <version>1.0.0</version>
+    <description>ROS2 Test Package for Debugging ROS2 Control Hardware Interface.</description>
+    <maintainer email="lee2002w@gmail.com">Seung-Hee,Lee</maintainer>
+    <author email="lee2002w@gmail.com">Seung-Hee,Lee</author>
+    <license>Apache License</license>
+
+    <buildtool_depend>ament_cmake</buildtool_depend>
+
+    <depend>backward_ros</depend>
+    <depend>controller_manager</depend>
+    <depend>controller_manager_msgs</depend>
+    <depend>hardware_interface</depend>
+    <depend>pluginlib</depend>
+    <depend>rclcpp</depend>
+    <depend>rclcpp_lifecycle</depend>
+
+    <test_depend>launch_testing_ament_cmake</test_depend>
+
+    <export>
+        <build_type>ament_cmake</build_type>
+    </export>
+
+</package>

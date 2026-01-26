@@ -1,0 +1,9 @@
+<library path="my_hardware_interface">
+    <class name="my_hardware_interface/myHardwareInterface"
+           type="my_hardware_interface::myHardwareInterface"
+           base_class_type="hardware_interface::SystemInterface">
+        <description>
+            ROS2 Hardware Interface for Debugging Test.
+        </description>
+  </class>
+</library>
